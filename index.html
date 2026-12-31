@@ -1000,7 +1000,7 @@ function update(dt) {
     });
     var ddx = player.x - 0, ddz = player.z - 7.42;
     var dd = Math.hypot(ddx, ddz);
-    var facingDoor = ((ddx * -Math.sin(player.yaw) + ddz * -Math.cos(player.yaw)) / (dd || 1)) > 0.1;
+    var facingDoor = ((-ddx * -Math.sin(player.yaw) + -ddz * -Math.cos(player.yaw)) / (dd || 1)) > 0.1;
     if (best === 'key' && bd < 1.7) {
       showPrompt(isTouch ? 'دوس "تفاعل" تاخد المفتاح' : 'اضغط E تاخد المفتاح');
     } else if (dd < 2.6 && !doorOpen && facingDoor) {
